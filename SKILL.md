@@ -1,5 +1,5 @@
 ---
-name: fastapi-clean-llm
+name: fastapi-llmport
 description: A guide for developers to quickly and cleanly integrate cloud AI API providers using FastAPI, based on Clean Architecture (Hexagonal Architecture) and the Dependency Inversion Principle. Use this skill when you need to call LLMs (OpenAI/Gemini/Anthropic) in FastAPI, switch providers, stream responses (SSE), produce structured output, generate text embeddings, retry, or do token billing; or when creating a new feature/Service/Adapter, refactoring, or reviewing a layered architecture.
 user-invocable: true
 allowed-tools: Read, Glob, Grep, Edit, Write, Bash

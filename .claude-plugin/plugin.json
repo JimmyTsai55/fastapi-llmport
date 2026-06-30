@@ -1,12 +1,12 @@
 {
-  "name": "fastapi-clean-llm",
+  "name": "fastapi-llmport",
   "description": "Clean Architecture + FastAPI skill for integrating swappable cloud AI providers (OpenAI/Gemini/Anthropic): chat, streaming (SSE), structured output, embeddings, retries, and token/cost tracking.",
   "version": "1.0.0",
   "author": {
     "name": "JimmyTsai55"
   },
-  "homepage": "https://github.com/JimmyTsai55/fastapi-clean-llm",
-  "repository": "https://github.com/JimmyTsai55/fastapi-clean-llm",
+  "homepage": "https://github.com/JimmyTsai55/fastapi-llmport",
+  "repository": "https://github.com/JimmyTsai55/fastapi-llmport",
   "license": "MIT",
   "keywords": [
     "fastapi",

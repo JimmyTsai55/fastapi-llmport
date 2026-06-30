@@ -1,4 +1,4 @@
-# fastapi-clean-llm
+# fastapi-llmport
 
 **繁體中文** | [English](README.md) | [简体中文](README.zh-CN.md)
 
@@ -22,21 +22,21 @@
 **A. Plugin marketplace(推薦)**
 
 ```
-/plugin marketplace add JimmyTsai55/fastapi-clean-llm
-/plugin install fastapi-clean-llm@jimmytsai55
+/plugin marketplace add JimmyTsai55/fastapi-llmport
+/plugin install fastapi-llmport@jimmytsai55
 ```
 
 **B. npx(一行安裝)**
 
 ```bash
-npx github:JimmyTsai55/fastapi-clean-llm            # 全域   (~/.claude/skills)
-npx github:JimmyTsai55/fastapi-clean-llm --project  # 本專案 (./.claude/skills)
+npx github:JimmyTsai55/fastapi-llmport            # 全域   (~/.claude/skills)
+npx github:JimmyTsai55/fastapi-llmport --project  # 本專案 (./.claude/skills)
 ```
 
 **C. 手動 git clone**
 
 ```bash
-git clone https://github.com/JimmyTsai55/fastapi-clean-llm ~/.claude/skills/fastapi-clean-llm
+git clone https://github.com/JimmyTsai55/fastapi-llmport ~/.claude/skills/fastapi-llmport
 ```
 
 ## 環境需求

@@ -2,19 +2,19 @@
 "use strict";
 
 /**
- * Installer for the "fastapi-clean-llm" Claude Code skill.
+ * Installer for the "fastapi-llmport" Claude Code skill.
  *
  * Copies the skill files into the user's Claude skills directory so Claude Code
  * can auto-discover them. Run via:
- *   npx github:JimmyTsai55/fastapi-clean-llm           # global install
- *   npx github:JimmyTsai55/fastapi-clean-llm --project # install into ./.claude/skills
+ *   npx github:JimmyTsai55/fastapi-llmport           # global install
+ *   npx github:JimmyTsai55/fastapi-llmport --project # install into ./.claude/skills
  */
 
 const fs = require("fs");
 const os = require("os");
 const path = require("path");
 
-const SKILL_NAME = "fastapi-clean-llm";
+const SKILL_NAME = "fastapi-llmport";
 
 // Files/dirs that are installer/repo machinery — never copied into the skill dir.
 const EXCLUDE = new Set([

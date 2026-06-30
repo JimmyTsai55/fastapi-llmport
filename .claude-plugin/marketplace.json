@@ -6,7 +6,7 @@
   "description": "Claude Code skills by JimmyTsai55.",
   "plugins": [
     {
-      "name": "fastapi-clean-llm",
+      "name": "fastapi-llmport",
       "source": "./",
       "description": "Clean Architecture + FastAPI skill for integrating swappable cloud AI providers (OpenAI/Gemini/Anthropic).",
       "version": "1.0.0",

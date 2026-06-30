@@ -1,4 +1,4 @@
-# fastapi-clean-llm
+# fastapi-llmport
 
 **English** | [繁體中文](README.zh-TW.md) | [简体中文](README.zh-CN.md)
 
@@ -22,21 +22,21 @@ Pick one — the skill behaves the same once installed. Restart Claude Code afte
 **A. Plugin marketplace (recommended)**
 
 ```
-/plugin marketplace add JimmyTsai55/fastapi-clean-llm
-/plugin install fastapi-clean-llm@jimmytsai55
+/plugin marketplace add JimmyTsai55/fastapi-llmport
+/plugin install fastapi-llmport@jimmytsai55
 ```
 
 **B. npx (one-liner)**
 
 ```bash
-npx github:JimmyTsai55/fastapi-clean-llm            # global   (~/.claude/skills)
-npx github:JimmyTsai55/fastapi-clean-llm --project  # this repo (./.claude/skills)
+npx github:JimmyTsai55/fastapi-llmport            # global   (~/.claude/skills)
+npx github:JimmyTsai55/fastapi-llmport --project  # this repo (./.claude/skills)
 ```
 
 **C. Manual git clone**
 
 ```bash
-git clone https://github.com/JimmyTsai55/fastapi-clean-llm ~/.claude/skills/fastapi-clean-llm
+git clone https://github.com/JimmyTsai55/fastapi-llmport ~/.claude/skills/fastapi-llmport
 ```
 
 ## Requirements
