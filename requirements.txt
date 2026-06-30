@@ -1,0 +1,16 @@
+# Always install the latest of each. These are minimum FLOORS (>=), not pins —
+# they just guarantee the version is new enough for the APIs shown in the docs.
+
+# --- Web framework ---
+fastapi>=0.110
+uvicorn[standard]>=0.29
+
+# --- Validation / settings ---
+pydantic>=2.6
+pydantic-settings>=2.2
+
+# --- Cloud AI providers (install only the ones you actually use) ---
+openai>=1.50          # AsyncOpenAI, chat.completions.parse, stream_options(include_usage)
+google-genai>=1.0     # IMPORTANT: the new unified SDK. Import is `from google import genai`.
+                      # This is NOT the old `google-generativeai` package — do not install that one.
+anthropic>=0.40       # AsyncAnthropic, client.messages.stream(), tool use
