@@ -1,0 +1,37 @@
+{
+  "name": "fastapi-clean-llm",
+  "version": "1.0.0",
+  "description": "A Claude Code skill: Clean Architecture + FastAPI guide for integrating swappable cloud AI providers (OpenAI/Gemini/Anthropic) — chat, streaming, structured output, embeddings, retries, token tracking.",
+  "bin": {
+    "fastapi-clean-llm": "bin/install.js"
+  },
+  "files": [
+    "bin/",
+    "SKILL.md",
+    "*.md",
+    "scripts/",
+    "requirements.txt",
+    ".env.example",
+    "LICENSE"
+  ],
+  "keywords": [
+    "claude",
+    "claude-code",
+    "claude-skill",
+    "fastapi",
+    "llm",
+    "clean-architecture",
+    "openai",
+    "gemini",
+    "anthropic"
+  ],
+  "license": "MIT",
+  "author": "JimmyTsai55",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JimmyTsai55/fastapi-clean-llm.git"
+  },
+  "engines": {
+    "node": ">=14"
+  }
+}

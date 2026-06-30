@@ -15,6 +15,30 @@ A Clean Architecture (Hexagonal) guide for building the **cloud-AI integration l
 - **Resilience & cost** — retry placement by layer, exponential backoff, and unified token/USD tracking.
 - **Clean Architecture discipline** — strict layering, dependency injection, and a code-template reference.
 
+## Installation
+
+Pick one — the skill behaves the same once installed. Restart Claude Code afterward.
+
+**A. Plugin marketplace (recommended)**
+
+```
+/plugin marketplace add JimmyTsai55/fastapi-clean-llm
+/plugin install fastapi-clean-llm@jimmytsai55
+```
+
+**B. npx (one-liner)**
+
+```bash
+npx github:JimmyTsai55/fastapi-clean-llm            # global   (~/.claude/skills)
+npx github:JimmyTsai55/fastapi-clean-llm --project  # this repo (./.claude/skills)
+```
+
+**C. Manual git clone**
+
+```bash
+git clone https://github.com/JimmyTsai55/fastapi-clean-llm ~/.claude/skills/fastapi-clean-llm
+```
+
 ## Requirements
 
 Always install the **latest** of each (the floors below just ensure the APIs in the docs exist). See [requirements.txt](requirements.txt).

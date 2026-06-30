@@ -15,6 +15,30 @@
 - **韧性与成本** — 按层级决定重试位置、指数退避、统一的 token/USD 追踪。
 - **Clean Architecture 纪律** — 严格分层、依赖注入,并附代码模板参考。
 
+## 安装
+
+三选一——装好后行为都一样。装完请重启 Claude Code。
+
+**A. Plugin marketplace(推荐)**
+
+```
+/plugin marketplace add JimmyTsai55/fastapi-clean-llm
+/plugin install fastapi-clean-llm@jimmytsai55
+```
+
+**B. npx(一行安装)**
+
+```bash
+npx github:JimmyTsai55/fastapi-clean-llm            # 全局   (~/.claude/skills)
+npx github:JimmyTsai55/fastapi-clean-llm --project  # 本项目 (./.claude/skills)
+```
+
+**C. 手动 git clone**
+
+```bash
+git clone https://github.com/JimmyTsai55/fastapi-clean-llm ~/.claude/skills/fastapi-clean-llm
+```
+
 ## 环境要求
 
 每个包都装**最新版**即可(下方的下限只是确保文档用到的 API 存在)。详见 [requirements.txt](requirements.txt)。
