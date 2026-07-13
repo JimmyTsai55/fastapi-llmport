@@ -16,17 +16,11 @@ const path = require("path");
 
 const SKILL_NAME = "fastapi-llmport";
 
-// Files/dirs that are installer/repo machinery — never copied into the skill dir.
+// Defensive: never copy repo machinery even if it somehow ends up in the skill dir.
 const EXCLUDE = new Set([
-  "bin",
   "node_modules",
-  "package.json",
-  "package-lock.json",
-  ".claude-plugin",
   ".git",
-  ".github",
-  ".gitignore",
-  ".npmignore",
+  ".DS_Store",
 ]);
 
 function parseArgs(argv) {
@@ -81,8 +75,8 @@ function main() {
     return;
   }
 
-  // The package root is the parent of this bin/ directory.
-  const srcRoot = path.join(__dirname, "..");
+  // The skill lives in skills/<name>/ under the package root (bin/'s parent).
+  const srcRoot = path.join(__dirname, "..", "skills", SKILL_NAME);
 
   // Sanity check: make sure we are copying an actual skill.
   if (!fs.existsSync(path.join(srcRoot, "SKILL.md"))) {

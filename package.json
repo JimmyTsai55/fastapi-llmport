@@ -7,11 +7,7 @@
   },
   "files": [
     "bin/",
-    "SKILL.md",
-    "*.md",
-    "scripts/",
-    "requirements.txt",
-    ".env.example",
+    "skills/",
     "LICENSE"
   ],
   "keywords": [

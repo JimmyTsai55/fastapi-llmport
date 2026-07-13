@@ -36,12 +36,13 @@ npx github:JimmyTsai55/fastapi-llmport --project  # 本项目 (./.claude/skills)
 **C. 手动 git clone**
 
 ```bash
-git clone https://github.com/JimmyTsai55/fastapi-llmport ~/.claude/skills/fastapi-llmport
+git clone https://github.com/JimmyTsai55/fastapi-llmport /tmp/fastapi-llmport
+cp -R /tmp/fastapi-llmport/skills/fastapi-llmport ~/.claude/skills/fastapi-llmport
 ```
 
 ## 环境要求
 
-每个包都装**最新版**即可(下方的下限只是确保文档用到的 API 存在)。详见 [requirements.txt](requirements.txt)。
+每个包都装**最新版**即可(下方的下限只是确保文档用到的 API 存在)。详见 [requirements.txt](skills/fastapi-llmport/requirements.txt)。
 
 ```
 fastapi>=0.110   pydantic>=2.6   pydantic-settings>=2.2
@@ -65,7 +66,7 @@ class AnalysisService:
 # 用一行配置切换 OpenAI <-> Gemini <-> Anthropic(例如 LLM_PROVIDER=anthropic),代码不用改。
 ```
 
-完整导览:先看 [SKILL.md](SKILL.md),再看 [llm-integration.md](llm-integration.md)。
+完整导览:先看 [SKILL.md](skills/fastapi-llmport/SKILL.md),再看 [llm-integration.md](skills/fastapi-llmport/llm-integration.md)。
 
 ## 许可证
 

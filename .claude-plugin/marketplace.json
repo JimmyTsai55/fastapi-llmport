@@ -8,6 +8,8 @@
     {
       "name": "fastapi-llmport",
       "source": "./",
+      "strict": false,
+      "skills": ["./skills/fastapi-llmport"],
       "description": "Clean Architecture + FastAPI skill for integrating swappable cloud AI providers (OpenAI/Gemini/Anthropic).",
       "version": "1.0.0",
       "author": {
