@@ -17,7 +17,7 @@
 
 ## 安装
 
-三选一——装好后行为都一样。装完请重启 Claude Code。
+三选**一**——装好后行为都一样。不要混用多种方式,否则 Claude Code 会载入两份 skill。装完请重启 Claude Code。
 
 **A. Plugin marketplace(推荐)**
 
@@ -39,6 +39,34 @@ npx github:JimmyTsai55/fastapi-llmport --project  # 本项目 (./.claude/skills)
 git clone https://github.com/JimmyTsai55/fastapi-llmport /tmp/fastapi-llmport
 cp -R /tmp/fastapi-llmport/skills/fastapi-llmport ~/.claude/skills/fastapi-llmport
 ```
+
+### 调用方式
+
+| 安装方式 | 指令 |
+|---|---|
+| A. Plugin marketplace | `/fastapi-llmport:fastapi-llmport` |
+| B. npx / C. git clone | `/fastapi-llmport` |
+
+做 FastAPI + LLM 相关任务时,Claude 也会自动启用这个 skill。
+
+### 更新
+
+```
+# A. Plugin marketplace
+/plugin marketplace update jimmytsai55
+/plugin update fastapi-llmport@jimmytsai55
+```
+
+```bash
+# B. npx:加 --force 重跑,覆盖已安装的版本
+npx github:JimmyTsai55/fastapi-llmport --force
+
+# C. git clone:pull 后复制内容(注意结尾的 /.)
+git -C /tmp/fastapi-llmport pull   # /tmp 被清掉的话就重新 clone
+cp -R /tmp/fastapi-llmport/skills/fastapi-llmport/. ~/.claude/skills/fastapi-llmport/
+```
+
+更新后请重启 Claude Code。
 
 ## 环境要求
 

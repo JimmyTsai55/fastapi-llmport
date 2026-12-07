@@ -17,7 +17,7 @@ A Clean Architecture (Hexagonal) guide for building the **cloud-AI integration l
 
 ## Installation
 
-Pick one — the skill behaves the same once installed. Restart Claude Code afterward.
+Pick **one** — the skill behaves the same once installed. Don't combine methods, or Claude Code loads two copies of the skill. Restart Claude Code afterward.
 
 **A. Plugin marketplace (recommended)**
 
@@ -39,6 +39,34 @@ npx github:JimmyTsai55/fastapi-llmport --project  # this repo (./.claude/skills)
 git clone https://github.com/JimmyTsai55/fastapi-llmport /tmp/fastapi-llmport
 cp -R /tmp/fastapi-llmport/skills/fastapi-llmport ~/.claude/skills/fastapi-llmport
 ```
+
+### Invoking
+
+| Installed via | Command |
+|---|---|
+| A. Plugin marketplace | `/fastapi-llmport:fastapi-llmport` |
+| B. npx / C. git clone | `/fastapi-llmport` |
+
+Claude also picks the skill up automatically for FastAPI + LLM tasks.
+
+### Updating
+
+```
+# A. Plugin marketplace
+/plugin marketplace update jimmytsai55
+/plugin update fastapi-llmport@jimmytsai55
+```
+
+```bash
+# B. npx: re-run with --force to overwrite the installed copy
+npx github:JimmyTsai55/fastapi-llmport --force
+
+# C. git clone: pull, then copy the contents (note the trailing /.)
+git -C /tmp/fastapi-llmport pull   # clone again if /tmp was cleared
+cp -R /tmp/fastapi-llmport/skills/fastapi-llmport/. ~/.claude/skills/fastapi-llmport/
+```
+
+Restart Claude Code after updating.
 
 ## Requirements
 
