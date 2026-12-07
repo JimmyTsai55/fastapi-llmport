@@ -1,6 +1,6 @@
 {
   "name": "fastapi-llmport",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A Claude Code skill: Clean Architecture + FastAPI guide for integrating swappable cloud AI providers (OpenAI/Gemini/Anthropic) — chat, streaming, structured output, embeddings, retries, token tracking.",
   "bin": {
     "fastapi-llmport": "bin/install.js"
